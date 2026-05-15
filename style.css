@@ -244,9 +244,10 @@ nav.scrolled {
 
 .hero-eyebrow {
     font-size: 0.68rem;
+    font-weight: bold;
     letter-spacing: 0.35em;
     text-transform: uppercase;
-    color: var(--gold);
+    color: var(--cream);
     margin-bottom: 1.5rem;
     display: flex;
     align-items: center;
@@ -955,6 +956,7 @@ hr.divider {
     color: var(--rust);
 }
 
+
 /* ─────────────────────────────────────────
        FOOTER
     ───────────────────────────────────────── */
@@ -1066,6 +1068,29 @@ footer {
     text-decoration: none;
 }
 
+/* ── WHATSAPP FLOTANTE ── */
+.whatsapp-flotante {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background-color: #25d366;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+  z-index: 999;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.whatsapp-flotante:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 28px rgba(37, 211, 102, 0.6);
+}
+
+
 /* ─────────────────────────────────────────
        RESPONSIVE
     ───────────────────────────────────────── */
@@ -1163,6 +1188,14 @@ footer {
     .contact-wrap {
         gap: 2rem;
     }
+
+    /* WHATSAPP FLOTANTE */
+  .whatsapp-flotante {
+    bottom: 20px;
+    right: 20px;
+    width: 52px;
+    height: 52px;
+  }
 }
 
 @media (max-width: 480px) {
@@ -1181,3 +1214,5 @@ footer {
         text-align: center;
     }
 }
+
+ 
